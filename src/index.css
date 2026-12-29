@@ -1,6 +1,4 @@
 @import 'tailwindcss';
-/* As skills em .claude trazem exemplos com classes Tailwind que inchariam o CSS de produção. */
-@source not '../.claude';
 
 /* Legibilidade sob sol forte (seção 7): fundo claro, texto quase preto e bold,
    nunca depender só de cor. Números-chave >= 18-20px. */
